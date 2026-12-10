@@ -1,0 +1,12 @@
+---
+title: "Meet the team"
+format: html
+---
+
+## 👥 Team
+
+- Abby Hay
+- Ida Lie-Nielsen
+- Taylor Michael
+- Nathalie Ylenia Triches
+- Mauricio Toro

@@ -10,7 +10,7 @@ execute:
 
 website:
   favicon: content/images/lter.png
-  title: "LTER Quarto Website Template"
+  title: "Arctic-Boreal Phenology"
   repo-url: https://github.com/lter/quarto-website-template
   repo-actions: [issue]
   navbar:
@@ -25,8 +25,10 @@ website:
       - href: index.qmd
       - section: "Pages"
         contents: 
-          - text: "Page 1"
+          - text: "About the project"
             href: content/page-01.qmd
+          - text: "Meet the team"
+            href: content/page-02.qmd
   page-footer: 
     center: "&copy; 2026 LTER"
     background: secondary

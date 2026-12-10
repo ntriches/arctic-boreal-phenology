@@ -2,6 +2,14 @@
 
 // Colors
 /* LTER Network Office logo colors */
+/* from coolors.co, Sky Blue Freshness */
+$darkblue:#05668d;
+$lightblue:#427aa1;
+$highlight-blue:#284b63;
+$grey:#ebf2fa;
+$darkgreen:#679436;
+$lightgreen:#a5be00;
+
 $lter-green-1: #97AE3F;
 $lter-green-2: #5A5C37;
 $lter-green-3: #374228;
@@ -26,14 +34,14 @@ $font-size: 25px;
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Open+Sans:wght@300&display=swap');
 
 // Base document colors
-$navbar-bg: $lter-green-1; // navbar
-$navbar-fg: $cream; // navbar foreground elements
-$sidebar-bg: $lter-blue-1; // sidebar
-$sidebar-fg: $cream; // sidebar foreground elements
-$navbar-hl: $lter-green-3; // highlight color when on a page
-$body-bg: $cream; // page background
+$navbar-bg: $darkblue; // navbar
+$navbar-fg: $darkgreen; // navbar foreground elements
+$sidebar-bg: $darkgreen; // sidebar
+$sidebar-fg: $lightgreen; // sidebar foreground elements
+$navbar-hl: $highlight-blue; // highlight color when on a page
+$body-bg: $gray-0; // page background
 $body-color: $black; // page text
-$footer-bg: $lter-green-2; // footer
+$footer-bg: $highlight-blue; // footer
 $footer-fg: $gray-0; // footer text
 $link-color: $lter-blue-2; // hyperlinks
 
