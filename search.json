@@ -4,80 +4,64 @@
     "href": "index.html",
     "title": "Home",
     "section": "",
-    "text": "Welcome! This is the webpage of the Arctic-Boreal Phenology group.",
+    "text": "Welcome! This is the webpage of the Arctic-Boreal Phenology group.\nThis project is part of the Synthesis Skills for Early Career Researchers (SSECR), organized by the Long Term Ecological Research (LTER) Network, running from September to December 2026.",
     "crumbs": [
       "Home"
     ]
   },
   {
-    "objectID": "index.html#project",
-    "href": "index.html#project",
-    "title": "Home",
-    "section": "📌 Project",
-    "text": "📌 Project\nThis project is part of the Synthesis Skills for Early Career Researchers (SSECR), organized by the Long Term Ecological Research (LTER) Network, running from September to December 2026.",
+    "objectID": "content/page-01.html",
+    "href": "content/page-01.html",
+    "title": "About the project",
+    "section": "",
+    "text": "The group investigates how global warming has changed the timing and length of seasons across Arctic-Boreal regions, and how these changes may affect greenhouse gas (GHG) fluxes.\nOur central question is:\nThe Arctic is warming four to seven times faster than the global average (Rantanen et al., 2022). Changes in the timing of spring, summer, autumn, and winter can affect snow and permafrost thaw, vegetation development, soil conditions, and ultimately carbon cycling and GHG emissions.\nWe are particularly interested in the shoulder seasons (spring and autumn) and their role in shaping ecosystem processes during the following summer and winter.",
     "crumbs": [
-      "Home"
+      "Pages",
+      "About the project"
     ]
   },
   {
-    "objectID": "index.html#about-the-project",
-    "href": "index.html#about-the-project",
-    "title": "Home",
-    "section": "🌎 About the project",
-    "text": "🌎 About the project\nThe group investigates how global warming has changed the timing and length of seasons across Arctic-Boreal regions, and how these changes may affect greenhouse gas (GHG) fluxes.\nOur central question is:\n\nHow have changes in the timing and length of seasons affected greenhouse gas fluxes (CO2, CH4) across Arctic-Boreal ecosystems, and what are the drivers of these changes across different ecosystem types and regions?\n\nThe Arctic is warming four to seven times faster than the global average (Rantanen et al., 2022). Changes in the timing of spring, summer, autumn, and winter can affect snow and permafrost thaw, vegetation development, soil conditions, and ultimately carbon cycling and GHG emissions.\nWe are particularly interested in the shoulder seasons (spring and autumn) and their role in shaping ecosystem processes during the following summer and winter.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#team",
-    "href": "index.html#team",
-    "title": "Home",
-    "section": "👥 Team",
-    "text": "👥 Team\n\nAbby Hay\nIda Lie-Nielsen\nTaylor Michael\nNathalie Ylenia Triches\nMauricio Toro",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#objective",
-    "href": "index.html#objective",
-    "title": "Home",
+    "objectID": "content/page-01.html#objective",
+    "href": "content/page-01.html#objective",
+    "title": "About the project",
     "section": "🎯 Objective",
     "text": "🎯 Objective\nA key challenge is to harmonize observations from different networks and locations. We will explore ways to combine long-term climate and ecological observations and identify common patterns in seasonal change across the Arctic-Boreal region.\nThe project may involve:\n\nIdentifying and evaluating relevant long-term datasets.\nHarmonizing variables, temporal coverage, and metadata across datasets.\nQuantifying changes in seasonal timing and duration.\nLinking seasonal changes to ecosystem conditions and GHG fluxes.\nExploring spatial and temporal patterns across the Arctic-Boreal region.",
     "crumbs": [
-      "Home"
+      "Pages",
+      "About the project"
     ]
   },
   {
-    "objectID": "index.html#reference",
-    "href": "index.html#reference",
-    "title": "Home",
+    "objectID": "content/page-01.html#reference",
+    "href": "content/page-01.html#reference",
+    "title": "About the project",
     "section": "📚 Reference",
     "text": "📚 Reference\nRantanen, M. et al. (2022). The Arctic has warmed nearly four times faster than the globe since 1979. Communications Earth & Environment, 3, 168.",
     "crumbs": [
-      "Home"
+      "Pages",
+      "About the project"
     ]
   },
   {
-    "objectID": "index.html#supplementary-resources",
-    "href": "index.html#supplementary-resources",
-    "title": "Home",
-    "section": "Supplementary Resources",
-    "text": "Supplementary Resources\n\nThis is your website home! For more information on creating/maintaining a Quarto website, check out our relevant workshop: https://lter.github.io/workshop-quarto/",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "content/page-01.html#sub-title",
-    "href": "content/page-01.html#sub-title",
-    "title": "Page Title",
-    "section": "Sub-title",
-    "text": "Sub-title\nContent",
+    "objectID": "content/page-02.html",
+    "href": "content/page-02.html",
+    "title": "Meet the team",
+    "section": "",
+    "text": "Abby Hay\nIda Lie-Nielsen\nTaylor Michael\nNathalie Ylenia Triches\nMauricio Toro",
     "crumbs": [
       "Pages",
-      "Page 1"
+      "Meet the team"
+    ]
+  },
+  {
+    "objectID": "content/page-02.html#team",
+    "href": "content/page-02.html#team",
+    "title": "Meet the team",
+    "section": "",
+    "text": "Abby Hay\nIda Lie-Nielsen\nTaylor Michael\nNathalie Ylenia Triches\nMauricio Toro",
+    "crumbs": [
+      "Pages",
+      "Meet the team"
     ]
   }
 ]
