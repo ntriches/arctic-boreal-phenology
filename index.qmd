@@ -9,6 +9,7 @@ Welcome! This is the webpage of the Arctic-Boreal Phenology group.
 
 This project is part of the **[Synthesis Skills for Early Career Researchers (SSECR)](https://lter.github.io/ssecr/)**, organized by the **[Long Term Ecological Research (LTER) Network](https://lternet.edu/)**, running from September to December 2026.
 
+![Cloudberries (Photo credit: Nathalie Ylenia Triches)](content/images/cloudberries.jpg)
 
 
 
